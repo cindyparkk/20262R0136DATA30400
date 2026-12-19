@@ -1,0 +1,13 @@
+{
+  "winner": "complete_repeat",
+  "training": {
+    "complete": {
+      "model": "37762ca0c5ce2de35ab550a7814c82eb67f0a07c267012657e410cc2609541d0"
+    }
+  },
+  "arms": {
+    "complete_repeat": {
+      "hits": 1643
+    }
+  }
+}

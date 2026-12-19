@@ -1,0 +1,11 @@
+{
+  "structure": {
+    "n": 50000,
+    "nonempty": 49277,
+    "edges": 3839862,
+    "weights": "ae74df5d8ed96ed6aff650ad4b6fc391404d9269ced84ddb78ba125e593f1269",
+    "links": "570942b026481850c3fc396bd3d5bc27aa779e647654eced3f049e22fc37b118",
+    "threshold": 0.24,
+    "prior": 0.05
+  }
+}
