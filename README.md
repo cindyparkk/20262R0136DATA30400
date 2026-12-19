@@ -1,6 +1,10 @@
 # Matching Five Reviews to a Product
 
-DATA304, Fall 2026. This is the frozen inference code for the single submitted configuration. It does not fit or select a new model. Use the four original course files and the matching trained checkpoints. The repository excludes course data and trained parameters. The earlier CPU experiment is in [baseline](baseline/README.md). Run its commands inside that directory.
+DATA304, Fall 2026. The root pipeline runs frozen Final Fusion inference. It does not fit or select a new model. Use the four original course files and the matching trained checkpoints. The repository excludes course data and trained parameters.
+
+## Comparison experiments
+
+Use [comparison](comparison/README.md) to reproduce the BM25, dense, hybrid and learning-to-rank results in Table 2. Run `bash comparison/run.sh /absolute/path/to/project_release.zip` with the separate Python 3.11 environment described there. The earlier [baseline](baseline/README.md) uses a different training split and ranking loss. The instructions below apply to Final Fusion only.
 
 ## Reproduction status
 
