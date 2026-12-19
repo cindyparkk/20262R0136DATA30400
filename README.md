@@ -4,7 +4,7 @@ DATA304, Fall 2026. This is the frozen inference code for the single submitted c
 
 ## Reproduction status
 
-The final run requires the 17 trained files listed in [MODEL_SHA256SUMS](MODEL_SHA256SUMS). A download link for these files is currently unavailable. The course archive contains the input data only. The public model downloads cannot replace the trained files.
+The final run requires the 17 trained files listed in [MODEL_SHA256SUMS](MODEL_SHA256SUMS). Download [2025320572_code.zip (4.08 GB) from Google Drive](https://drive.google.com/file/d/1Yqhtynz0FWKkMb7HmyDJ0RZqtD1uOXAO/view). If prompted, sign in with an account that has access or request access from the owner. The archive is 4,075,788,986 bytes and its Drive MD5 is `a48dd8b0e753af110ab1d95b3e8e3e6f`. The course archive contains the input data only. The public model downloads cannot replace the trained files.
 
 Once the inputs below are in place, use a fresh checkout on the reference hardware and run the following commands from the repository root. The script checks all trained files before downloading public models and runs the scoring groups sequentially.
 
@@ -20,7 +20,7 @@ The individual commands below provide an alternative for running one stage at a 
 Use a fresh directory on a Linux CUDA machine. The reference environment used Python 3.10.19, PyTorch 2.6.0, a C++ compiler with OpenMP, the zstd command and the packages in requirements.txt. Use the CUDA build of PyTorch. The CPU ranker ran on a host with 251 GiB of RAM. All paths below are relative to the repository root.
 
 1. Extract project_release.zip from the course LMS. Put catalog.json, train_gold.json, test_queries.json and category_taxonomy.txt under data/. Leave all contents, ordering and filenames unchanged.
-2. Copy the private checkpoint directory into this root, preserving its relative paths. Merge the subdirectories so that the existing source files remain in place. MODEL_SHA256SUMS lists every trained file expected by inference. Use a private transfer for these parameters. Keep all generated arrays local.
+2. Extract the Drive ZIP into a separate directory. Locate the trained files by their relative paths in MODEL_SHA256SUMS. Copy only those files into the repository at the same paths, keeping the GitHub source files intact. From the repository root, run `sha256sum -c MODEL_SHA256SUMS` and confirm all 17 entries pass before inference. Keep all generated arrays local.
 3. Run the public checkpoint download before processing data. The script requests only pinned files from the four model repositories listed below and checks their hashes. A machine with the corresponding public files already cached at the same paths can skip this command.
 
 ~~~bash
