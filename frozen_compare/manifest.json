@@ -1,0 +1,31 @@
+{
+  "mlm": {
+    "repo": "AntonXue/BERT-MLM",
+    "rev": "78d9b6b29c945727ca24d2e26edee5105df0b9e4",
+    "sha256": {
+      "config.json": "3833b84789f7aaa3b4cd5768a3630668e7d7468bd8e4f9402c36392cf1d4968a",
+      "model.safetensors": "fb6787ff65c32fc2c402f82b48fcddbc91e53bf98e9791363323ff30962708da",
+      "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+    }
+  },
+  "dlm": {
+    "repo": "AntonXue/BERT-DLM",
+    "rev": "dd241a826baf49ed9ad13e1d5ce114aece8e3b16",
+    "sha256": {
+      "config.json": "3833b84789f7aaa3b4cd5768a3630668e7d7468bd8e4f9402c36392cf1d4968a",
+      "model.safetensors": "cafbda5b5e0c77c9af7721b7d1d8da79ebac57cdfd5e25854f382ddd7a1e96a1",
+      "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+    }
+  },
+  "ltg": {
+    "repo": "ltg/ltg-bert-bnc",
+    "rev": "e1a145d9b6b020e1af5616c5a4179ead4dd345a5",
+    "sha256": {
+      "config.json": "de570b48505782f6edb4ba6769fb701efd3234178e6b9273472e4c2702e1c176",
+      "configuration_ltgbert.py": "12ae83e56ffcc7277e7678a5c02d5fb6737600a071ca78b7bfeb438c6a09ea59",
+      "modeling_ltgbert.py": "bf2d75935bffc57c80e3fcd9e2e5141a7042c589fe24a6f47a9545db68491508",
+      "pytorch_model.bin": "820ee7f7fdb806b0ce34758331cc6efb0f8b8bc4ba988d507386e5dfd3ef30a1",
+      "tokenizer.json": "00b5be412561977991a00ad187c3d14e16cfe32544819473d30f0ba2b51c0041"
+    }
+  }
+}
