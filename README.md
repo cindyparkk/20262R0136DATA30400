@@ -8,7 +8,7 @@ Use [comparison](comparison/README.md) to reproduce the BM25, dense, hybrid and 
 
 ## Reproduction status
 
-The final run requires the 17 trained files listed in [MODEL_SHA256SUMS](MODEL_SHA256SUMS). Download [2025320572_code.zip (4.08 GB) from Google Drive](https://drive.google.com/file/d/1Yqhtynz0FWKkMb7HmyDJ0RZqtD1uOXAO/view). If prompted, sign in with an account that has access or request access from the owner. The archive is 4,075,788,986 bytes and its Drive MD5 is `a48dd8b0e753af110ab1d95b3e8e3e6f`. The course archive contains the input data only. The public model downloads cannot replace the trained files.
+The final run requires the 17 trained files listed in [MODEL_SHA256SUMS](MODEL_SHA256SUMS). Download [2025320572_code.zip (4.08 GB)](https://drive.google.com/file/d/1S6ylCwOKEvyd8pPafTvl-HlRrSkOdO9y/view?usp=sharing) from the [Google Drive project folder](https://drive.google.com/drive/folders/1l2LB9Xe9U7CJUp52Hwp56CiZrQEdxsr-?usp=drive_link). The archive contains all 17 trained files. Verify the archive before extraction with `shasum -a 256 2025320572_code.zip`. The expected SHA-256 is `b02db9f1cb7c8ab74b075c7d6d98c34dd184c912a1978bb9f889211b8a707ed0`. The course archive contains the input data only. The public model downloads cannot replace the trained files.
 
 Once the inputs below are in place, use a fresh checkout on the reference hardware and run the following commands from the repository root. The script checks all trained files before downloading public models and runs the scoring groups sequentially.
 
