@@ -1,0 +1,178 @@
+{
+  "model": "complete_repeat",
+  "hits": 1643,
+  "n": 2000,
+  "recall": {
+    "retrieval": {
+      "1": 587,
+      "5": 1091,
+      "10": 1312,
+      "20": 1507,
+      "50": 1729,
+      "100": 1842,
+      "200": 1923
+    },
+    "tree": {
+      "1": 917,
+      "5": 1403,
+      "10": 1591,
+      "20": 1739,
+      "50": 1865,
+      "100": 1914,
+      "200": 1923
+    },
+    "attention": {
+      "1": 947,
+      "5": 1440,
+      "10": 1616,
+      "20": 1750,
+      "50": 1879,
+      "100": 1921,
+      "200": 1923
+    },
+    "final": {
+      "1": 957,
+      "5": 1456,
+      "10": 1643,
+      "20": 1759,
+      "50": 1880,
+      "100": 1919,
+      "200": 1923
+    }
+  },
+  "changes": {
+    "retrieval": {
+      "gained": 360,
+      "lost": 29
+    },
+    "tree": {
+      "gained": 64,
+      "lost": 12
+    },
+    "attention": {
+      "gained": 55,
+      "lost": 28
+    },
+    "final": {
+      "gained": 0,
+      "lost": 0
+    }
+  },
+  "by_first_rank": [
+    [
+      1,
+      10,
+      1312,
+      1283
+    ],
+    [
+      11,
+      50,
+      417,
+      287
+    ],
+    [
+      51,
+      100,
+      113,
+      44
+    ],
+    [
+      101,
+      200,
+      81,
+      29
+    ],
+    [
+      201,
+      201,
+      77,
+      0
+    ]
+  ],
+  "by_first_rank_columns": [
+    "first_rank",
+    "last_rank",
+    "number_of_queries",
+    "hits_after_ranking"
+  ],
+  "missing_target_rank": 201,
+  "diagnostics": {
+    "macro": {
+      "retrieval": 0.6814824561403509,
+      "tree": 0.7995087719298245,
+      "attention": 0.8159912280701754,
+      "final": 0.8257192982456141
+    },
+    "category_groups": [
+      [
+        16,
+        350,
+        700,
+        485,
+        559,
+        568,
+        573
+      ],
+      [
+        28,
+        100,
+        350,
+        235,
+        283,
+        296,
+        300
+      ],
+      [
+        152,
+        50,
+        950,
+        592,
+        749,
+        752,
+        770
+      ]
+    ],
+    "paired_bootstrap": {
+      "retrieval": [
+        0.148,
+        0.1835
+      ],
+      "tree": [
+        0.0175,
+        0.0345
+      ],
+      "attention": [
+        0.0045,
+        0.0225
+      ]
+    },
+    "hits": {
+      "retrieval": 1312,
+      "tree": 1591,
+      "attention": 1616,
+      "final": 1643
+    }
+  },
+  "category_group_columns": [
+    "training_queries_per_category",
+    "categories",
+    "validation_queries",
+    "retrieval_hits",
+    "tree_hits",
+    "attention_hits",
+    "final_hits"
+  ],
+  "score_replay": {
+    "hits": 1643,
+    "same_top10": 2000,
+    "same_order": 2000,
+    "max_score_diff": 6.940960884094238e-05,
+    "reference": {
+      "tree": true,
+      "deep": false,
+      "scores": false
+    }
+  },
+  "note": "Validation only. CPU and GPU ranking layers agree on all ordered top tens. Floating point scores differ across executions. The reference hash is exact for the trees."
+}
